@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>News</title>
     <link rel="stylesheet" href="styles.css">
+    <script src="myJS.js"></script>
 </head>
 <body>
     <h1>My Favorite Vacations</h1>
@@ -16,7 +17,7 @@
     </div>
 
     <h2>Below is my favorite vactions:</h2>
-
+    <div class="container">
     <table>
         <tr>
             <th>Destination</th>
@@ -33,6 +34,25 @@
             <td>$3000</td>
         </tr>
     </table>
+    <!--example of inline JS---->
+    <h2>Any suggestions</h2>
+    <form>
+        <label>Type your suggestions here:</label>
+        <input type="text">
+
+        <button onclick="alert('Hi, thanks for your suggestions')">Submit 1--alert message</button>
+        <button onclick="prompt('Hi, thanks for your suggestions')">Submit 2--prompt message</button>
+        <button onclick="confirm('Hi, thanks for your suggestions')">Submit 3--confirm message</button>
+
+        <button onclick="myAlertFunction()">Click me to trigger external JS script</button>
+    </form>
+
+    <!--example of embedded JS-->
+    <script>
+        document.write("that was a good suggestions!");
+
+    </script>
+    </div>
     
 </body>
 </html>
