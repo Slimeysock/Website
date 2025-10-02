@@ -1,0 +1,18 @@
+/*CSS Style rule :  selector + property::value*/
+
+/* Example of element selctor*/
+p{
+    color:red
+}
+/* Example of class selector */
+.my-class{
+    color:blue
+
+}
+
+ol{
+    font-style:italic
+}
+
+/* Example of ID selector */
+#para1{color:green}
